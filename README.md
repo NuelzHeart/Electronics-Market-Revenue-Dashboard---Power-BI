@@ -8,8 +8,6 @@
   Electronics Market Revenue Dashboard – Power BI
 </h1>
 
-<img width="915" height="545" alt="Market Data (Electronics) 2025-10-28 12_03_19 PM" src="https://github.com/user-attachments/assets/9d4db29b-323e-4446-8db9-cf122643f36f" />
-
 ## Table of Contents
 - [Description](#-description)
 - [Project Objectives](#-project-objectives)
@@ -89,8 +87,7 @@ This dashboard helps stakeholders:
 ## 🗂 Electronics Market Dataset
 - <a href="https://github.com/NuelzHeart/Electronics-Market-Revenue-Dashboard---Power-BI/blob/main/Electronic%20Market%20dataset.xlsx">Dataset</a>
 ## 📊 Electronic Data Dashboard
--  <a href="https://github.com/NuelzHeart/Electronics-Market-Revenue-Dashboard---Power-BI/blob/main/Electronics%20Data%20Dashboard.png">View Dashboard</a>
-
+![Electronics Data Dashboard](Electronics%20Data%20Dashboard.png)
 
 ## 📊 Key Performance Indicators
 | KPI | Value |
